@@ -1,44 +1,37 @@
 {
-  "name": "@knowbly/postcss-overflow-scrolling-touch",
-  "version": "0.0.1",
-  "description": "Put native-feeling elastic/inertia scrolling whenever we have an element with overflow: scroll (or overflow-x / overflow-y)",
-  "keywords": [
-    "postcss",
-    "css",
-    "postcss-plugin",
-    "-webkit-overflow-scrolling",
-    "touch"
-  ],
-  "scripts": {
-    "test": "jest && eslint *.js"
-  },
-  "license": "MIT",
-  "repository": "Knowbly/postcss-overflow-scrolling-touch",
-  "bugs": {
-    "url": "https://github.com/Knowbly/postcss-overflow-scrolling-touch/issues"
-  },
-  "homepage": "https://github.com/Knowbly/postcss-overflow-scrolling-touch",
-  "dependencies": {
-    "postcss": "^7.0.6"
-  },
-  "devDependencies": {
-    "@logux/eslint-config": "^27.0.0",
-    "eslint": "^5.10.0",
-    "eslint-config-postcss": "^3.0.7",
-    "eslint-config-standard": "^12.0.0",
-    "eslint-plugin-es5": "^1.3.1",
-    "eslint-plugin-import": "^2.14.0",
-    "eslint-plugin-jest": "^22.1.2",
-    "eslint-plugin-node": "^8.0.0",
-    "eslint-plugin-promise": "^4.0.1",
-    "eslint-plugin-security": "^1.4.0",
-    "eslint-plugin-standard": "^4.0.0",
-    "jest": "^23.6.0"
-  },
-  "eslintConfig": {
-    "extends": "eslint-config-postcss/es5"
-  },
-  "jest": {
-    "testEnvironment": "node"
-  }
+    "name": "@knowbly/postcss-overflow-scrolling-touch",
+    "version": "0.0.3",
+    "description": "Put native-feeling elastic/inertia scrolling whenever we have an element with overflow: scroll (or overflow-x / overflow-y)",
+    "main": "index.js",
+    "scripts": {
+        "test:unit": "vue-cli-service test:unit",
+        "lint": "vue-cli-service lint",
+        "commit": "npx git-cz"
+    },
+    "vuePlugins": {
+        "resolveFrom": "../../"
+    },
+    "dependencies": {
+        "postcss": "^7.0.6"
+    },
+    "keywords": [
+        "postcss",
+        "css",
+        "postcss-plugin",
+        "-webkit-overflow-scrolling",
+        "touch"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/knowbly/npm-packages.git",
+        "directory": "packages/postcss-overflow-scrolling-touch"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/knowbly/npm-packages/issues"
+    },
+    "homepage": "https://github.com/knowbly/npm-packages/tree/master/packages/postcss-overflow-scrolling-touch#readme",
+    "publishConfig": {
+        "access": "public"
+    }
 }
